@@ -1,58 +1,49 @@
-# [Vue2 + xgplayer 仿网易云音乐播放器](https://demo.zusheng.club/cloud_music/#/)
+# Vue2 + xgplayer 仿网易云音乐播放器
 
-正在用 vue3、vite、typescript 仿 AppleMusic 重新写了一个移动端的播放器
-
-![图片](http://cdn.zusheng.club/screenshots/blog/vite-music.gif)
-
-[体验一下 demo(建议手机)](https://demo.zusheng.club/music)
+> 历史归档项目：旧域名 `*.zusheng.club`（原在线预览、图床与博客链接）已下线，仅保留源码参考。最新项目见 [zusheng.cc](https://zusheng.cc)。
 
 ## 前言
 
-API 源自[网易云音乐 NodeJS 版 API](http://github.com/Binaryify/NeteaseCloudMusicApi)，非常感谢 API 提供者。
+API 源自[网易云音乐 NodeJS 版 API](https://github.com/Binaryify/NeteaseCloudMusicApi)，非常感谢 API 提供者。
 
-最近一项考试需要用到 vue2 所有没有选择 3，本身也很少接触 Audio API。发现如此全面的网易云音乐 API 后来踩踩坑，交互界面参考 Spotify、YouTuBe Music，后续考虑用 vue3、vite、typescript 练手。
+最近一项考试需要用到 vue2 所以没有选择 3，本身也很少接触 Audio API。发现如此全面的网易云音乐 API 后来踩踩坑，交互界面参考 Spotify、YouTube Music，后续有用 vue3、vite、typescript 重写移动端版本。
 
-目前仍在开发，如果对您有帮助，您可以点右上角 "Star" 支持一下 谢谢！
+如果对您有帮助，欢迎点右上角 "Star" 支持一下，谢谢！
 
 ## 演示
 
 1. 主页
 
-![图片](http://cdn.zusheng.club/screenshots/cloud-music/01.png)
+![主页](./screenshots/01.png)
 
-![图片](http://cdn.zusheng.club/screenshots/cloud-music/02.png)
+![主页](./screenshots/02.png)
 
 2. 自动提取主题色
 
-![图片](http://cdn.zusheng.club/screenshots/cloud-music/gif_02.gif)
+![自动提取主题色](./screenshots/gif_02.gif)
 
-![图片](http://cdn.zusheng.club/screenshots/cloud-music/03.png)
+![自动提取主题色](./screenshots/03.png)
 
 3. 播放 mv
 
-![图片](http://cdn.zusheng.club/screenshots/cloud-music/07.png)
+![播放 mv](./screenshots/07.png)
 
 4. 艺人详情
 
-![图片](http://cdn.zusheng.club/screenshots/cloud-music/gif_01.gif)
+![艺人详情](./screenshots/gif_01.gif)
 
 5. 播放列表
 
-![图片](http://cdn.zusheng.club/screenshots/cloud-music/05.png)
+![播放列表](./screenshots/05.png)
 
 ## 项目中遇到的问题和总结记录
 
-- [虚拟无限滚动列表组件](https://blog.zusheng.club/Blog/Detail?_id=6257ca3adccd7d03d37e93ad)
-
-- [用 Observer API 配合 Vue 自定义指令实现全局图片懒加载](https://blog.zusheng.club/Blog/Detail?_id=6261568ddccd7d03d37e93af)
-
-- [Vue3 中使用 mapActions 和 mapMutations 语法糖](https://blog.zusheng.club/Blog/Detail?_id=6261568ddccd7d03d37e93af)
-
-- [Canvas 提取图片主题色](https://blog.zusheng.club/Blog/Detail?_id=6261568ddccd7d03d37e93af)
-
-- [Canvas 压缩图片分辨率](https://blog.zusheng.club/Blog/Detail?_id=6261568ddccd7d03d37e93af)
-
-- [mouse 和 touch 冲突](https://blog.zusheng.club/Blog/Detail?_id=6261568ddccd7d03d37e93af)
+- 虚拟无限滚动列表组件
+- 用 Observer API 配合 Vue 自定义指令实现全局图片懒加载
+- Vue3 中使用 mapActions 和 mapMutations 语法糖
+- Canvas 提取图片主题色
+- Canvas 压缩图片分辨率
+- mouse 和 touch 冲突
 
 ## 技术栈
 
@@ -87,7 +78,3 @@ API 源自[网易云音乐 NodeJS 版 API](http://github.com/Binaryify/NeteaseCl
 - [x] 随机播放
 - [x] 播放模式
 - [ ] 歌词
-
-[我的博客](https://blog.zusheng.club)
-
-[项目地址](https://demo.zusheng.club/cloud_music/#/)
